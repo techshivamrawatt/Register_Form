@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Students data</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            background-color: #fff;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #045f90;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #e0f7e0;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        button {
+            background-color: #045f90;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        button:hover {
+            background-color: #045f90;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <h1>All Students</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Reciept No</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>Semester</th>
+                <th>Payment</th>
+                <th>Date</th>
+                <th>Form fees</th>
+                <th>Semester fees</th>
+                <th>Admission fees</th>
+                <th>Annual fees</th>
+                <th>Examination fees</th>
+                <th>Bus fees</th>
+                <th>Total fees</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for data in datas %}
+            <tr>
+                <td>{{ data[0] }}</td>
+                <td>{{ data[1] }}</td>
+                <td>{{ data[2] }}</td>
+                <td>{{ data[3] }}</td>
+                <td>{{ data[4] }}</td>
+                <td>{{ data[5] }}</td>
+                <td>{{ data[6] }}</td>
+                <td>{{ data[7] }}</td>
+                <td>{{ data[8] }}</td>
+                <td>{{ data[9] }}</td>
+                <td>{{ data[10] }}</td>
+                <td>{{ data[11] }}</td>
+                <td>{{ data[12] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <br><br>
+    <a href="/"><button>Back</button></a>
+</body>
+</html>

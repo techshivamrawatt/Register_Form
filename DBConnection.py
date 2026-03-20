@@ -36,10 +36,5 @@ def view_fees_Record():
     cursor = conn.cursor()
     cursor.execute("SELECT * FROM fees")
     data = cursor.fetchall()
-    print("Recipt\t|\tName\t|\tCourse\t|\tSemester\t|\tPayment Mode\t|\tDate\t|\tForm Fees\t|")
-    for row in data:
-        print(row)
-
     conn.close()
-
-# view_fees_Record()        
+    return data        
